@@ -1,0 +1,6 @@
+@Abra.Web2Lead.Api_HostAddress = http://localhost:5287
+
+GET {{Abra.Web2Lead.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
